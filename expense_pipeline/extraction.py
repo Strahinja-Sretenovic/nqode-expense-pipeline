@@ -31,8 +31,10 @@ Fields:
   other = nothing above fits or the item cannot be identified.
   A refunded item keeps the category of what was refunded.
 - is_alcohol: true only for alcoholic drinks. The vendor being a pub or a bar is not enough.
-- is_personal: true for things meant for private use or leisure, such as games, gifts to
-  oneself, clothes or cosmetics. Ordinary food on a work day or business trip is not personal.
+- is_personal: true for things meant for private use or leisure, such as games and gaming
+  accessories, gifts to oneself, clothes or cosmetics. Judge the item that is printed on the
+  document, even when the claim describes it as something for work. Ordinary food on a work day
+  or business trip is not personal.
 - nights: number of hotel nights in total, 0 when there is no accommodation.
 - transport_type: public (bus, train, tram, plane, passes), taxi, other, or none.
 - is_client_meal: true when the claim says the meal was with a client.

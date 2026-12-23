@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,reasoning
+1,meal,22.00,REJECTED,"The document contains only alcohol (Draft beer 0.5 l, Plum brandy 0.03 l), which the policy does not reimburse. The claim states a lunch with a client, but the receipt shows only alcoholic drinks and no food items."
+2,software,480.00,MANUAL_REVIEW,"Equipment, software and services cost 480.00 EUR, over the 200.00 EUR limit for automatic approval. Reviewer should check whether the purchase was needed and approved in advance."
+3,accommodation,110.00,APPROVED,Accommodation for 110.00 EUR per night is within the 120.00 EUR limit. The receipt shows 1 night of accommodation which fits the conference trip described.
+4,meal,60.00,APPROVED,Meal with client Omega Ltd for 60.00 EUR is within the 80.00 EUR limit. The receipt shows lunch items from Terasa Restaurant which fits the claim description of a client lunch with Omega Ltd.
+5,services,150.00,APPROVED,"Services for 150.00 EUR is within the 200.00 EUR limit for automatic approval. The claim states the venue was for a client presentation, and the invoice lists a conference room rental."
+6,meal,25.00,APPROVED,Meal for 25.00 EUR is within the 30.00 EUR limit. The receipt lists lunch items matching the claim description of a workday lunch.
+7,software,80.00,APPROVED,Software for 80.00 EUR is within the 200.00 EUR limit for automatic approval. The claim description matches the software license listed in the invoice.
+8,meal,18.00,MANUAL_REVIEW,"Document 33311/2026 from Kod Lale Restaurant was also submitted in claim 23. Reviewer should check which one of these claims is valid, so the expense is paid only once."
+9,meal,95.00,REJECTED,"The meal costs 95.00 EUR, over the 80.00 EUR limit for a meal with a client."
+10,equipment,90.00,REJECTED,"The document contains only personal expenses (Wireless game controller, Video game, sports simulation), which the policy does not reimburse. The claim states headset for online meetings, but the document lists a wireless game controller and a video game."
+11,services,60.00,MANUAL_REVIEW,"The claim description ""misc"" is too vague to explain the business purpose of the services invoice. Reviewer should check with the employee what was bought and for which business purpose."
+12,equipment,200.00,APPROVED,"Equipment for 200.00 EUR is within the 200.00 EUR limit for automatic approval. The claim lists a keyboard and mouse, which directly matches the mechanical keyboard and wireless mouse bought on the receipt."
+13,transport,10.00,REJECTED,"The claimed amount of 30.00 EUR does not match the document total of 10.00 EUR, so the claim has to be submitted again with the correct amount."
+14,software,49.00,APPROVED,Software for 49.00 EUR is within the 200.00 EUR limit for automatic approval. The claim for a UI icon pack one-time license matches the invoice for the icon pack license.
+15,equipment,-20.00,MANUAL_REVIEW,This is a credit note for -20.00 EUR. Reviewer should check whether the original purchase was reimbursed and has to be offset.
+16,accommodation,115.00,APPROVED,Accommodation for 115.00 EUR per night is within the 120.00 EUR limit. The invoice for a single room in Vienna fits the description of accommodation for a trade fair.
+17,accommodation,140.00,APPROVED,"Accommodation for 110.00 EUR per night is within the 120.00 EUR limit; meal for 20.00 EUR is within the 30.00 EUR limit; transport for 10.00 EUR is for business. The claim states a business trip to Belgrade for 1 night, and the invoice lists 1 night of accommodation, dinner, and parking matching the trip."
+18,equipment,450.00,MANUAL_REVIEW,"Equipment, software and services cost 450.00 EUR, over the 200.00 EUR limit for automatic approval. Reviewer should check whether the purchase was needed and approved in advance."
+19,meal,24.80,APPROVED,"Meal with client Muller GmbH for 24.80 EUR is within the 80.00 EUR limit. The receipt lists lunch items from The Brew Café, which matches the claim of having a meal with a client."
+20,transport,14.00,APPROVED,Transport for 14.00 EUR is for business. The claim description mentions a taxi to a meeting and the document is a taxi receipt for 14.00 EUR.
+21,services,40.00,MANUAL_REVIEW,"Document 32782/2026 from Print Studio Plus was also submitted in claim 25. Reviewer should check which one of these claims is valid, so the expense is paid only once."
+22,accommodation,300.00,REJECTED,"Accommodation costs 150.00 EUR per night, over the 120.00 EUR limit."
+23,meal,18.00,MANUAL_REVIEW,"Document 33311/2026 from Kod Lale Restaurant was also submitted in claim 8. Reviewer should check which one of these claims is valid, so the expense is paid only once."
+24,transport,9.00,APPROVED,"Public transport for 9.00 EUR is always approved. The claim describes an airport bus to the city centre in Budapest, and the receipt shows a single ticket for the Airport - City Centre route."
+25,services,40.00,MANUAL_REVIEW,"Document 32782/2026 from Print Studio Plus was also submitted in claim 21. Reviewer should check which one of these claims is valid, so the expense is paid only once."
+26,services,150.00,APPROVED,Equipment and services for 150.00 EUR is within the 200.00 EUR limit for automatic approval. The claim description for an online course and technical book matches the invoice items for a cloud architecture course and software architecture book.
+27,services,100.00,APPROVED,Services for 100.00 EUR is within the 200.00 EUR limit for automatic approval. The claim states contract translation and the invoice lists 10 pages of contract translation matching the description.
+28,meal,40.00,REJECTED,"The meal costs 40.00 EUR, over the 30.00 EUR limit for a meal without a client."
+29,other,45.00,MANUAL_REVIEW,"The claim description 'Expenses' is too vague and the items are only listed as 'Item 1' and 'Item 2', making it impossible to determine a business purpose. Reviewer should check with the employee what was bought and for which business purpose."
+30,equipment,530.00,MANUAL_REVIEW,"Equipment, software and services cost 530.00 EUR, over the 200.00 EUR limit for automatic approval. Reviewer should check whether the purchase was needed and approved in advance."
+31,services,35.00,APPROVED,"Services for 35.00 EUR is within the 200.00 EUR limit for automatic approval. The claim states a workday in Ljubljana, and the invoice shows a day pass for a coworking space in Ljubljana on 15 Dec 2026."
+32,transport,12.00,APPROVED,Public transport for 12.00 EUR is always approved. The bus ticket from Novi Sad to Belgrade fits the claim of traveling for a client meeting.
+33,transport,12.00,MANUAL_REVIEW,The taxi ride at 03:10 on a Saturday night makes the claimed business meeting purpose implausible. Reviewer should check with the employee what the expense was really for.
+34,equipment,150.00,APPROVED,"Equipment for 150.00 EUR is within the 200.00 EUR limit for automatic approval. The claim for a monitor for work fits the purchase of a 24"" Full HD monitor on the receipt."
+35,software,-12.00,MANUAL_REVIEW,This is a credit note for -12.00 EUR. Reviewer should check whether the original purchase was reimbursed and has to be offset.
+36,services,120.00,APPROVED,"Services for 120.00 EUR is within the 200.00 EUR limit for automatic approval. The claim states room for a team workshop, and the invoice shows a workshop room rental."
+37,transport,59.90,APPROVED,"Public transport for 59.90 EUR is always approved. The claim states a train trip to Hamburg for a client visit, which fits the train ticket from Berlin to Hamburg."
+38,software,12.00,APPROVED,"Software for 12.00 EUR is within the 200.00 EUR limit for automatic approval. The claim description mentions a monthly license for a note-taking tool, which matches the CloudNote Pro plan invoice."
+39,transport,30.00,APPROVED,Public transport for 30.00 EUR is always approved. The claim for a monthly city transport pass matches the receipt for a monthly pass.
+40,meal,6.00,APPROVED,"Meal for 6.00 EUR is within the 30.00 EUR limit. The claim description mentions breakfast on a business trip, and the receipt shows pastry and yogurt bought at 07:50, which matches the meal category."
